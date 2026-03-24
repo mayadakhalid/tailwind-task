@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FitSync - Health & Fitness App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<div class="w-full font-sans relative overflow-hidden">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-xl shadow-sm border-b border-gray-100">
+        <div class="w-[90%] mx-auto py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3 group cursor-pointer">
+               <h1 class="text-2xl md:text-3xl font-extrabold tracking-tight bg-gradient-to-r from-emerald-500 via-teal-500 to-blue-500 bg-clip-text text-transparent transition-transform duration-300 group-hover:scale-105">
+                FitSync
+               </h1>
+              <span class="text-[10px] md:text-xs bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full font-bold border border-emerald-100">
+                Health & Fitness App
+             </span>
+            </div>
+
+            <nav class="hidden md:flex gap-10 text-gray-600 font-medium">
+                <a href="#" class="relative group hover:text-emerald-600 transition-all">Home
+                    <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-emerald-500 transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="#" class="relative group hover:text-emerald-600 transition-all">Features
+                    <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-emerald-500 transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="#" class="relative group hover:text-emerald-600 transition-all">Workouts
+                    <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-emerald-500 transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="#" class="relative group hover:text-emerald-600 transition-all">Pricing
+                    <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-emerald-500 transition-all duration-300 group-hover:w-full"></span>
+                </a>
+            </nav>
+
+            <button class="bg-emerald-500 text-white px-6 py-2 rounded-xl font-semibold shadow-lg shadow-emerald-200 hover:bg-emerald-600 transition-all active:scale-95">
+                Download Now
+            </button>
+        </div>
+    </header>
+</div>
+    <!-- Hero Section -->
+    <section class="relative w-full min-h-screen pt-32 pb-20 flex flex-col justify-center overflow-hidden bg-[#f4f9f6]">
+        
+        <div class="absolute inset-0 w-full h-full -z-20 opacity-[0.04]" 
+             style="background-image: radial-gradient(#059669 1.5px, transparent 1.5px); background-size: 30px 30px;">
+        </div>
+
+        <div class="absolute inset-0 -z-10 pointer-events-none overflow-hidden">
+            <div class="absolute top-[-10%] left-[-10%] w-[600px] h-[600px] bg-emerald-400/20 blur-[120px] rounded-full mix-blend-multiply"></div>
+            <div class="absolute bottom-[-10%] right-[-5%] w-[500px] h-[500px] bg-teal-300/20 blur-[120px] rounded-full mix-blend-multiply"></div>
+            <div class="absolute top-[30%] right-[30%] w-[400px] h-[400px] bg-blue-300/10 blur-[100px] rounded-full mix-blend-multiply"></div>
+        </div>
+
+        <div class="relative w-[90%] mx-auto flex items-center z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center w-full">
+                
+                <div class="space-y-8">
+                    <h1 class="text-5xl lg:text-7xl font-black text-gray-900 leading-[1.1]">
+                        Transform Your <br/>
+                        <span class="bg-gradient-to-r from-emerald-600 to-teal-500 bg-clip-text text-transparent">
+                            Fitness Journey
+                        </span> 
+                    </h1>
+
+                    <p class="text-gray-600 max-w-lg text-xl leading-relaxed">
+                        Your ultimate health & fitness companion. Track workouts, meals, and progress with AI-powered insights.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-gray-700 font-medium">
+                        <div class="flex items-center gap-3">
+                            <span class="bg-emerald-100 text-emerald-600 p-1 rounded-full text-xs">✔</span>
+                            <span>AI Workout Plans</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="bg-emerald-100 text-emerald-600 p-1 rounded-full text-xs">✔</span>
+                            <span>1M+ Active Users</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="bg-emerald-100 text-emerald-600 p-1 rounded-full text-xs">✔</span>
+                            <span>Pro Coaches</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-5">
+                        <button class="bg-gradient-to-br from-emerald-500 to-teal-600 text-white px-10 py-5 rounded-2xl font-bold shadow-2xl hover:shadow-emerald-500/40 hover:-translate-y-1 transition-all text-lg">
+                            START FREE TRIAL
+                        </button>
+                        <button class="bg-white border-2 border-emerald-100 px-10 py-5 rounded-2xl text-gray-700 flex items-center gap-3 font-bold hover:border-emerald-500 hover:text-emerald-600 transition-all text-lg shadow-sm">
+                            <span class="text-emerald-500">▶</span> WATCH DEMO
+                        </button>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <div class="relative w-full h-[450px] rounded-[2.5rem] overflow-hidden shadow-[0_40px_80px_-20px_rgba(0,0,0,0.15)] border-8 border-white bg-white">
+                        <img src="imgs/Copilot_20260324_102201.png" 
+                             alt="Fitness App Dashboard" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    </div>
+
+                    <div class="absolute -bottom-8 -left-8 bg-white/95 backdrop-blur-md border border-gray-100 p-6 rounded-[2rem] shadow-2xl flex items-center gap-5 hover:-translate-y-3 transition-all duration-500">
+                        <div class="w-14 h-14 bg-emerald-500 text-white flex items-center justify-center rounded-2xl text-3xl shadow-lg shadow-emerald-200">
+                            🔥
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500 font-bold uppercase tracking-wider">Active Users</p>
+                            <p class="font-black text-3xl text-gray-900">1.2M+</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- 1111111111111 -->
+    <section class="mx-auto w-[90%] my-28 font-sans antialiased text-center">
+
+        <div class="mb-16 flex flex-col items-center">
+            <h2 class="text-5xl lg:text-6xl font-black text-slate-900 leading-tight bg-gradient-to-r from-emerald-500 via-teal-500 to-blue-500 bg-clip-text text-transparent drop-shadow-md">
+                Core Features
+            </h2>
+            <p class="mt-4 text-gray-600 text-lg max-w-2xl">
+                Everything you need to reach your peak fitness and health goals.
+            </p>
+            <div class="w-20 h-1.5 bg-gradient-to-r from-emerald-500 via-teal-500 to-emerald-600 rounded-full shadow-md mt-6"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <div class="group relative p-6 lg:p-8 rounded-2xl bg-white/80 backdrop-blur-xl border border-transparent shadow-lg flex flex-col items-center text-center overflow-hidden h-[22rem] transition-all duration-500 hover:-translate-y-3 hover:scale-105 hover:shadow-[0_10px_25px_rgba(0,128,128,0.35),0_0_15px_rgba(0,255,128,0.3)] hover:border-2 hover:border-gradient-to-r hover:from-emerald-400 hover:via-teal-400 hover:to-blue-400">
+                <div class="relative w-24 h-24 rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-r from-emerald-400 to-teal-500 shadow-xl border-3 border-white/60 transition-all duration-500 group-hover:scale-110 group-hover:rotate-3 group-hover:shadow-[0_0_20px_rgba(0,255,128,0.6)]">
+                    <img src="https://img.icons8.com/ios-filled/80/000000/dumbbell.png" alt="Workout" class="w-16 h-16 lg:w-20 lg:h-20 transition-all duration-500 group-hover:scale-125">
+                </div>
+                <h4 class="text-xl lg:text-2xl font-bold text-slate-900 mb-4 tracking-tight transition-colors duration-300 group-hover:text-emerald-600">
+                    Smart Workout Tracker
+                </h4>
+                <p class="text-slate-600 leading-relaxed text-sm lg:text-base max-w-sm px-2 lg:px-0">
+                    Track every rep, set & rest with AI-powered form analysis and personalized workout recommendations.
+                </p>
+            </div>
+
+            <div class="group relative p-6 lg:p-8 rounded-2xl bg-white/80 backdrop-blur-xl border border-transparent shadow-lg flex flex-col items-center text-center overflow-hidden h-[22rem] transition-all duration-500 hover:-translate-y-3 hover:scale-105 hover:shadow-[0_10px_25px_rgba(0,128,128,0.35),0_0_15px_rgba(0,255,128,0.3)] hover:border-2 hover:border-gradient-to-r hover:from-emerald-400 hover:via-teal-400 hover:to-blue-400">
+                <div class="relative w-24 h-24 rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-r from-emerald-400 to-teal-500 shadow-xl border-3 border-white/60 transition-all duration-500 group-hover:scale-110 group-hover:rotate-3 group-hover:shadow-[0_0_20px_rgba(0,255,128,0.6)]">
+                    <img src="https://img.icons8.com/ios-filled/80/000000/apple.png" alt="Nutrition" class="w-16 h-16 lg:w-20 lg:h-20 transition-all duration-500 group-hover:scale-125">
+                </div>
+                <h4 class="text-xl lg:text-2xl font-bold text-slate-900 mb-4 tracking-tight transition-colors duration-300 group-hover:text-emerald-600">
+                    Nutrition Coach
+                </h4>
+                <p class="text-slate-600 leading-relaxed text-sm lg:text-base max-w-sm px-2 lg:px-0">
+                    Personalized meal plans, macro tracking & calorie calculator powered by nutrition science.
+                </p>
+            </div>
+
+            <div class="group relative p-6 lg:p-8 rounded-2xl bg-white/80 backdrop-blur-xl border border-transparent shadow-lg flex flex-col items-center text-center overflow-hidden h-[22rem] transition-all duration-500 hover:-translate-y-3 hover:scale-105 hover:shadow-[0_10px_25px_rgba(0,128,128,0.35),0_0_15px_rgba(0,255,128,0.3)] hover:border-2 hover:border-gradient-to-r hover:from-emerald-400 hover:via-teal-400 hover:to-blue-400">
+                <div class="relative w-24 h-24 rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-r from-emerald-400 to-teal-500 shadow-xl border-3 border-white/60 transition-all duration-500 group-hover:scale-110 group-hover:rotate-3 group-hover:shadow-[0_0_20px_rgba(0,255,128,0.6)]">
+                    <img src="https://img.icons8.com/ios-filled/80/000000/combo-chart.png" alt="Analytics" class="w-16 h-16 lg:w-20 lg:h-20 transition-all duration-500 group-hover:scale-125">
+                </div>
+                <h4 class="text-xl lg:text-2xl font-bold text-slate-900 mb-4 tracking-tight transition-colors duration-300 group-hover:text-emerald-600">
+                    Progress Analytics
+                </h4>
+                <p class="text-slate-600 leading-relaxed text-sm lg:text-base max-w-sm px-2 lg:px-0">
+                    Advanced charts, PR tracking & performance predictions to keep you motivated and on track.
+                </p>
+            </div>
+
+        </div>
+    </section>  
+
+    <!-- 2222222222222222222 -->
+    <section class="w-full bg-gradient-to-r from-emerald-500 via-teal-500 to-blue-500 py-20 my-28 relative overflow-hidden">
+
+        <div class="absolute top-0 left-0 w-32 h-32 bg-white/10 rounded-full -translate-x-1/2 -translate-y-1/2 blur-2xl"></div>
+        <div class="absolute bottom-0 right-0 w-64 h-64 bg-white/5 rounded-full translate-x-1/4 translate-y-1/4 blur-3xl"></div>
+
+        <div class="mx-auto w-[90%] relative z-10">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white">
+                
+                <div class="flex flex-col items-center justify-center space-y-2 group transition-transform duration-300 hover:scale-110">
+                    <span class="text-4xl md:text-6xl font-black tracking-tighter text-white drop-shadow-md">
+                        +500
+                    </span>
+                    <p class="text-white font-bold uppercase tracking-widest text-xs md:text-sm opacity-90">
+                        Active Members
+                    </p>
+                </div>
+
+                <div class="flex flex-col items-center justify-center space-y-2 group transition-transform duration-300 hover:scale-110">
+                    <span class="text-4xl md:text-6xl font-black tracking-tighter text-white drop-shadow-md">
+                        +1000
+                    </span>
+                    <p class="text-white font-bold uppercase tracking-widest text-xs md:text-sm opacity-90">
+                        Workouts Done
+                    </p>
+                </div>
+
+                <div class="flex flex-col items-center justify-center space-y-2 group transition-transform duration-300 hover:scale-110">
+                    <span class="text-4xl md:text-6xl font-black tracking-tighter text-white drop-shadow-md">
+                        +50
+                    </span>
+                    <p class="text-white font-bold uppercase tracking-widest text-xs md:text-sm opacity-90">
+                        Expert Coaches
+                    </p>
+                </div>
+
+                <div class="flex flex-col items-center justify-center space-y-2 group transition-transform duration-300 hover:scale-110">
+                    <span class="text-4xl md:text-6xl font-black tracking-tighter text-white drop-shadow-md">
+                        +10
+                    </span>
+                    <p class="text-white font-bold uppercase tracking-widest text-xs md:text-sm opacity-90">
+                        Years of Experience
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 333333333333333333-->
+    <section id="team" class="mx-auto w-[90%] my-28 font-sans antialiased text-center relative overflow-visible">
+
+        <div class="mb-16 flex flex-col items-center">
+            <h2 class="text-5xl lg:text-6xl font-black text-slate-900 leading-tight bg-gradient-to-r from-emerald-500 via-teal-500 to-blue-500 bg-clip-text text-transparent drop-shadow-md">
+                Meet Our Expert Team
+            </h2>
+            <p class="mt-4 text-gray-600 text-lg max-w-2xl">
+                Elite fitness coaches, nutritionists & tech experts dedicated to transforming your life.
+            </p>
+            <div class="w-20 h-1.5 bg-gradient-to-r from-emerald-500 via-teal-500 to-emerald-600 rounded-full shadow-md mt-6"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-4">
+
+            <article class="group relative rounded-2xl bg-white border border-slate-200 shadow-lg flex flex-col items-center text-center overflow-hidden transition-all duration-500 hover:-translate-y-3 hover:scale-105 hover:shadow-xl hover:border-emerald-500">
+                <div class="relative w-full aspect-square overflow-hidden rounded-t-2xl">
+                    <img src="imgs/Copilot_20260324_094324.png" alt="Mike Johnson" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 flex items-center justify-center gap-3 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-blue-600 hover:bg-blue-100 hover:scale-110 transition-transform duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-blue-400 hover:bg-blue-100 hover:scale-110 transition-transform duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-blue-800 hover:bg-blue-100 hover:scale-110 transition-transform duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-slate-900 group-hover:text-slate-900 transition-colors">Mike Johnson</h4>
+                    <p class="text-emerald-600 font-bold text-[12px] uppercase tracking-widest mt-1 mb-2">Head Coach</p>
+                    <p class="text-slate-500 text-sm leading-relaxed">Certified personal trainer with 12+ years of pro experience.</p>
+                </div>
+            </article>
+
+            <article class="group relative rounded-2xl bg-white border border-slate-200 shadow-lg flex flex-col items-center text-center overflow-hidden transition-all duration-500 hover:-translate-y-3 hover:scale-105 hover:shadow-xl hover:border-teal-500">
+                <div class="relative w-full aspect-square overflow-hidden rounded-t-2xl">
+                    <img src="imgs/Gemini_Generated_Image_9dghq19dghq19dgh.png" alt="Sarah Wilson" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 flex items-center justify-center gap-3 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-blue-600 hover:bg-blue-100 hover:scale-110 transition-transform duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-blue-400 hover:bg-blue-100 hover:scale-110 transition-transform duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-blue-800 hover:bg-blue-100 hover:scale-110 transition-transform duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-slate-900 group-hover:text-slate-900 transition-colors">Sarah Wilson</h4>
+                    <p class="text-emerald-600 font-bold text-[12px] uppercase tracking-widest mt-1 mb-2">Nutritionist</p>
+                    <p class="text-slate-500 text-sm leading-relaxed">Sports nutrition specialist & customized diet planner.</p>
+                </div>
+            </article>
+
+            <article class="group relative rounded-2xl bg-white border border-slate-200 shadow-lg flex flex-col items-center text-center overflow-hidden transition-all duration-500 hover:-translate-y-3 hover:scale-105 hover:shadow-xl hover:border-blue-500">
+                <div class="relative w-full aspect-square overflow-hidden rounded-t-2xl">
+                    <img src="imgs/Seller.jpg" alt="David Chen" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 flex items-center justify-center gap-3 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-blue-600 hover:bg-blue-100 hover:scale-110 transition-transform duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-blue-400 hover:bg-blue-100 hover:scale-110 transition-transform duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-blue-800 hover:bg-blue-100 hover:scale-110 transition-transform duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-slate-900 group-hover:text-slate-900 transition-colors">David Chen</h4>
+                    <p class="text-emerald-600 font-bold text-[12px] uppercase tracking-widest mt-1 mb-2">Lead Developer</p>
+                    <p class="text-slate-500 text-sm leading-relaxed">Mobile app architect & UI/UX perfectionist.</p>
+                </div>
+            </article>
+
+            <article class="group relative rounded-2xl bg-white border border-slate-200 shadow-lg flex flex-col items-center text-center overflow-hidden transition-all duration-500 hover:-translate-y-3 hover:scale-105 hover:shadow-xl hover:border-indigo-500">
+                <div class="relative w-full aspect-square overflow-hidden rounded-t-2xl">
+                    <img src="imgs/Copilot_20260324_100502.png" alt="Emma Davis" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 flex items-center justify-center gap-3 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-blue-600 hover:bg-blue-100 hover:scale-110 transition-transform duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-blue-400 hover:bg-blue-100 hover:scale-110 transition-transform duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-blue-800 hover:bg-blue-100 hover:scale-110 transition-transform duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-slate-900 group-hover:text-slate-900 transition-colors">Emma Davis</h4>
+                    <p class="text-emerald-600 font-bold text-[12px] uppercase tracking-widest mt-1 mb-2">Physiotherapist</p>
+                    <p class="text-slate-500 text-sm leading-relaxed">Injury prevention & muscle recovery specialist.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+    <footer class="bg-[#0b0f19] pt-20 pb-10 text-white font-sans relative overflow-hidden">
+
+        <div class="mx-auto w-[90%] grid grid-cols-1 lg:grid-cols-2 gap-10 items-stretch">
+
+            <div class="bg-[#151b28] p-10 rounded-3xl border border-slate-800 flex flex-col justify-between shadow-lg min-h-[400px]">
+                <h3 class="text-3xl font-black mb-8 text-white">Contact Us</h3>
+                <form class="space-y-4 flex-grow flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <input type="text" placeholder="Full Name" class="w-full bg-[#1c2433] p-4 rounded-xl border-none text-white outline-none focus:ring-1 focus:ring-emerald-500 transition-all duration-300">
+                        <input type="email" placeholder="Email Address" class="w-full bg-[#1c2433] p-4 rounded-xl border-none text-white outline-none focus:ring-1 focus:ring-emerald-500 transition-all duration-300">
+                        <textarea placeholder="Your message..." rows="5" class="w-full bg-[#1c2433] p-4 rounded-xl border-none text-white outline-none focus:ring-1 focus:ring-emerald-500 resize-none transition-all duration-300"></textarea>
+                    </div>
+                    <button class="w-full bg-emerald-500 py-4 rounded-xl font-bold shadow-xl shadow-emerald-900/20 hover:bg-emerald-600 hover:scale-105 transition-all duration-300 mt-4">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+
+            <div class="flex flex-col gap-6 min-h-[400px] justify-between">
+
+                <div>
+                    <h3 class="text-2xl font-black mb-8 text-white">Contact Information</h3>
+
+                    <div class="space-y-4 text-white/90">
+                        <div class="flex items-center gap-4"><i class="fas fa-map-marker-alt text-emerald-500"></i> <p>Cairo, Egypt</p></div>
+                        <div class="flex items-center gap-4"><i class="fas fa-phone-alt text-emerald-500"></i> <p>+20 123 456 7890</p></div>
+                        <div class="flex items-center gap-4"><i class="fas fa-envelope text-emerald-500"></i> <p>info@digitalpro.com</p></div>
+                    </div>
+                </div>
+
+                <div class="flex-grow bg-gradient-to-br from-emerald-500 to-teal-500 rounded-3xl flex flex-col items-center justify-center group cursor-pointer hover:scale-105 transition-all duration-300 p-6">
+                    <i class="fas fa-map-marked-alt text-4xl mb-3 opacity-80 group-hover:scale-110 transition-transform duration-300"></i>
+                    <p class="font-bold uppercase tracking-widest text-xs text-white">Site Map</p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="mx-auto w-[90%] border-t border-slate-800 mt-16 pt-8 flex flex-col lg:flex-row justify-between items-center text-white/70 text-sm gap-4 lg:gap-0">
+            <p>© 2026 DigitalPro. All rights reserved.</p>
+            
+            <div class="flex gap-4">
+                <a href="#" class="w-10 h-10 rounded-full bg-[#1c2433] flex items-center justify-center text-white/70 hover:bg-emerald-500 hover:text-white hover:-translate-y-1 transition-all duration-300 shadow-md">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="w-10 h-10 rounded-full bg-[#1c2433] flex items-center justify-center text-white/70 hover:bg-emerald-500 hover:text-white hover:-translate-y-1 transition-all duration-300 shadow-md">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="w-10 h-10 rounded-full bg-[#1c2433] flex items-center justify-center text-white/70 hover:bg-emerald-500 hover:text-white hover:-translate-y-1 transition-all duration-300 shadow-md">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="w-10 h-10 rounded-full bg-[#1c2433] flex items-center justify-center text-white/70 hover:bg-emerald-500 hover:text-white hover:-translate-y-1 transition-all duration-300 shadow-md">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+
+    </footer>
+</div>
+</body>
+</html>
